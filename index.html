@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal profile of Tushar Verma, aspiring software engineer interested in AI and machine learning.">
+  <title>Tushar Verma | Personal Profile</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="page">
+    <header class="site-header">
+      <div class="brand"><span class="brand-mark" aria-hidden="true">TV</span> Personal portfolio</div>
+      <button class="theme-button" id="theme-toggle" type="button" aria-pressed="false">
+        <span class="theme-icon" aria-hidden="true">☾</span> <span class="theme-label">Dark mode</span>
+      </button>
+    </header>
+    <main>
+      <article class="profile-card" aria-labelledby="profile-name">
+        <div class="cover" aria-hidden="true">
+          <div class="cover-grid"></div>
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <span class="cover-caption">PROFILE / 001</span>
+        </div>
+        <div class="card-content">
+          <div class="avatar" aria-hidden="true">TV</div>
+          <div class="identity">
+            <p class="eyebrow"><span class="status-dot"></span> Professional profile</p>
+            <h1 id="profile-name">Tushar Verma</h1>
+            <p class="role">Aspiring Software Engineer | AI &amp; ML</p>
+            <p class="location">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"/>
+                <circle cx="12" cy="10" r="2.5"/>
+              </svg>
+              Ghaziabad, India
+            </p>
+          </div>
+          <section class="skills-section" aria-labelledby="skills-heading">
+            <h2 id="skills-heading">Technical skills</h2>
+            <ul class="skills">
+              <li><span aria-hidden="true">01</span> Python</li>
+              <li><span aria-hidden="true">02</span> JavaScript</li>
+              <li><span aria-hidden="true">03</span> SQL</li>
+            </ul>
+          </section>
+          <section class="contact-section" aria-labelledby="contact-heading">
+            <h2 id="contact-heading">Connect with me</h2>
+            <a class="email-link" href="mailto:vermatushar20mar@gmail.com">vermatushar20mar@gmail.com</a>
+            <div class="actions">
+              <button class="copy-button" id="copy-email" type="button">Copy email</button>
+              <a class="social-link" href="https://github.com/Tushar00129" target="_blank" rel="noopener noreferrer">GitHub ↗<span class="sr-only"> (opens in a new tab)</span></a>
+              <a class="social-link" href="https://www.linkedin.com/in/tushar-verma-086396309" target="_blank" rel="noopener noreferrer">LinkedIn ↗<span class="sr-only"> (opens in a new tab)</span></a>
+            </div>
+            <p class="feedback" id="copy-feedback" role="status" aria-live="polite"></p>
+          </section>
+        </div>
+      </article>
+    </main>
+    <footer>Built with HTML, CSS &amp; JavaScript</footer>
+  </div>
+</body>
+</html>
